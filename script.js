@@ -54,8 +54,12 @@ function petalXY(f,index,u,v,open,breath,rotation){
 function build(){
  flowers=[];
  const small=W<600;
- const mainR=Math.min(W*.34,H*.265,205);
- const sideR=Math.min(W*(small?.205:.235),H*.17,128);
+ const mainR=small
+  ? Math.min(W*.45,H*.31,230)
+  : Math.min(W*.34,H*.265,205);
+ const sideR=small
+  ? Math.min(W*.24,H*.20,145)
+  : Math.min(W*.235,H*.17,128);
  const defs=[
   {x:W*.50,y:H*.49,r:mainR,n:570,delay:0,rot:-.31,p:PALETTES.main,outline:OUTLINES.main,center:CENTERS.main},
   {x:W*(small?.205:.235),y:H*.605,r:sideR,n:235,delay:420,rot:-.52,p:PALETTES.rose,outline:OUTLINES.rose,center:CENTERS.rose},

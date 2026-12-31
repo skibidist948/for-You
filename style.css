@@ -34,3 +34,26 @@ h1{font-size:clamp(23px,6.8vw,52px);font-weight:400;letter-spacing:.025em;white-
 .replay-button{position:fixed;z-index:4;left:16px;bottom:max(18px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:7px;padding:10px 12px;border:1px solid rgba(255,171,224,.48);border-radius:999px;background:rgba(30,8,36,.86);color:#ffe8f7;font:11px Arial,sans-serif;letter-spacing:.12em;box-shadow:0 0 18px rgba(218,105,203,.16);touch-action:manipulation}
 .replay-button:first-letter{font-size:18px}
 @media(max-width:390px){.replay-button{left:10px;bottom:max(14px,env(safe-area-inset-bottom));padding:9px 10px;font-size:9px}.gift-button{left:auto;right:10px;transform:none;bottom:max(14px,env(safe-area-inset-bottom));padding:9px 11px}.gift-label{font-size:9px}}
+
+/* Mobile scale refinement: larger central message and supporting text only. */
+@media (max-width: 600px) {
+  .message { padding: 0 8px; }
+  .name {
+    font-size: 12px;
+    letter-spacing: .48em;
+    margin-bottom: 12px;
+  }
+  .message h1 {
+    font-size: clamp(29px, 8.2vw, 37px);
+    letter-spacing: .015em;
+  }
+  .message p {
+    font-size: 10px;
+    letter-spacing: .17em;
+    margin-top: 14px;
+  }
+}
+@media (max-width: 390px) {
+  .message h1 { font-size: clamp(28px, 8vw, 33px); }
+  .message p { font-size: 9px; }
+}
