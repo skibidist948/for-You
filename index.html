@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08030d">
+<title>I Love Lilia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Три раскрывающиеся лилии из светящихся символов"></canvas>
+<div class="vignette"></div>
+
+<main class="message">
+  <div class="name"></div>
+  <h1>I LOVE LILIA</h1>
+  <p>Новый год новые мы?</p>
+</main>
+
+<button id="soundToggle" class="sound-toggle is-muted" type="button" aria-label="Включить музыку">
+  <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+  <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="m16 9 5 6m0-6-5 6"/></svg>
+</button>
+<div id="audioHint" class="audio-hint">Нажми на динамик, чтобы включить музыку</div>
+
+<button id="replayButton" class="replay-button" type="button" aria-label="Повторить раскрытие цветов">↻ <span>ЕЩЁ РАЗ</span></button>
+
+<button id="giftButton" class="gift-button" type="button" aria-label="Открыть подарок">
+  <span class="gift-box">🎁</span>
+</button>
+
+<div id="giftModal" class="modal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
+    <button id="closeModal" class="close" type="button" aria-label="Закрыть">×</button>
+    <div class="modal-kicker"></div>
+    <h2 id="giftTitle">Для тебя ♡</h2>
+    <p class="modal-copy"></p>
+    <p id="surpriseVideo" controls playsinline preload="metadata">
+      <a href="https://r2be.ru/dn5tUNg?r=wd&t=5888">
+      Кликни
+    </p>
+    
+  </div>
+</div>
+
+<audio id="backgroundMusic" src="music/music.mp3" loop preload="auto"></audio>
+<script src="script.js" defer></script>
+</body>
+</html>
